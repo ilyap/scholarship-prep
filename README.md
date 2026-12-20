@@ -11,6 +11,17 @@ cd app && python3 -m http.server 8765
 
 Icons are regenerated with `node tools/make-icons.mjs`.
 
+## Deploy
+
+Live at https://ilyap.github.io/scholarship-prep/ (GitHub Pages, served from the `gh-pages` branch = the contents of `app/`).
+After committing to `main`, publish with:
+
+```sh
+git subtree push --prefix app origin gh-pages
+```
+
+Bump `CACHE` in `app/sw.js` when you deploy, so installed phones pick up the new version on their next launch (or the one after).
+
 ## Structure
 
 ```
